@@ -93,8 +93,6 @@ checkoutButton.addEventListener("click", async function (e) {
   const formData = new FormData(form);
   const data = new URLSearchParams(formData);
   const objData = Object.fromEntries(data);
-  // const message = formatMessage(objData);
-  // window.open("http://wa.me/62895634930377?text=" + encodeURIComponent(message));
 
   // minta transaction token menggunakan ajax / fetch
   try {
@@ -108,19 +106,6 @@ checkoutButton.addEventListener("click", async function (e) {
     console.log(err.message);
   }
 });
-
-// format pesan whatsapp
-const formatMessage = (obj) => {
-  return `Data Customer 
-  Nama: ${obj.name} 
-  Email: ${obj.email} 
-  No HP: ${obj.phone}
-Data Pesanan
-   ${JSON.parse(obj.items).map((item) => `${item.name} (${item.quantity} x ${rupiah(item.total)}) \n`)}
-  TOTAL: ${rupiah(obj.total)}
-  Terima kasih. 
-  `;
-};
 
 // konversi ke Rupiah
 const rupiah = (number) => {

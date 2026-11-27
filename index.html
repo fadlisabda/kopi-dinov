@@ -30,25 +30,17 @@
       <div class="navbar-nav">
         <a href="#home">Home</a>
         <a href="#about">Tentang Kami</a>
-        <a href="#menu">Menu</a>
         <a href="#products">Produk</a>
         <a href="#contact">Kontak</a>
       </div>
       <div class="navbar-extra">
-        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <!-- <a href="#" id="search-button"><i data-feather="search"></i></a> -->
         <a href="#" id="shopping-cart-button">
           <i data-feather="shopping-cart"></i>
           <span class="quantity-badge" x-show="$store.cart.quantity" x-text="$store.cart.quantity"></span>
         </a>
         <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
       </div>
-
-      <!-- Search Form Start -->
-      <div class="search-form">
-        <input type="search" id="search-box" placeholder="search here..." />
-        <label for="search-box"><i data-feather="search"></i></label>
-      </div>
-      <!-- Search Form End -->
 
       <!-- Shopping Cart start -->
       <div class="shopping-cart">
@@ -124,44 +116,6 @@
     </section>
     <!-- About Section End -->
 
-    <!-- Menu Section Start -->
-    <section id="menu" class="menu">
-      <h2><span>Menu</span> Kami</h2>
-      <div class="row">
-        <div class="menu-card">
-          <img src="img/menu/1.jpg" alt="Espresso" class="menu-card-img" />
-          <h3 class="menu-card-title">- Espresso -</h3>
-          <p class="menu-card-price">IDR 15K</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/menu/1.jpg" alt="Espresso" class="menu-card-img" />
-          <h3 class="menu-card-title">- Espresso -</h3>
-          <p class="menu-card-price">IDR 15K</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/menu/1.jpg" alt="Espresso" class="menu-card-img" />
-          <h3 class="menu-card-title">- Espresso -</h3>
-          <p class="menu-card-price">IDR 15K</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/menu/1.jpg" alt="Espresso" class="menu-card-img" />
-          <h3 class="menu-card-title">- Espresso -</h3>
-          <p class="menu-card-price">IDR 15K</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/menu/1.jpg" alt="Espresso" class="menu-card-img" />
-          <h3 class="menu-card-title">- Espresso -</h3>
-          <p class="menu-card-price">IDR 15K</p>
-        </div>
-        <div class="menu-card">
-          <img src="img/menu/1.jpg" alt="Espresso" class="menu-card-img" />
-          <h3 class="menu-card-title">- Espresso -</h3>
-          <p class="menu-card-price">IDR 15K</p>
-        </div>
-      </div>
-    </section>
-    <!-- Menu Section End -->
-
     <!-- Products Section Start -->
     <section class="products" id="products" x-data="products">
       <h2><span>Produk Unggulan</span> Kami</h2>
@@ -180,16 +134,6 @@
 >
   <use href="img/feather-sprite.svg#shopping-cart" />
 </svg></i></a>
-              <a href="#" class="item-detail-button"><svg
-  width="24"
-  height="24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <use href="img/feather-sprite.svg#eye" />
 </svg></a>
             </div>
             <div class="product-image">
@@ -283,42 +227,11 @@
       <div class="socials">
         <a href="https://www.instagram.com/fadlisabdadinovv/" target="_blank"><i data-feather="instagram"></i></a>
       </div>
-      <div class="links">
-        <a href="#home">Home</a>
-        <a href="#about">Tentang Kami</a>
-        <a href="#menu">Menu</a>
-        <a href="#contact">Kontak</a>
-      </div>
       <div class="credit">
         <p>Created by <a href="https://www.instagram.com/fadlisabdadinovv/" target="_blank">fadli</a>. | &copy; <span id="year"></span>.</p>
       </div>
     </footer>
     <!-- Footer End -->
-
-    <!-- Modal Box Item Detail start -->
-    <div class="modal" id="item-detail-modal">
-      <div class="modal-container">
-        <a href="#" class="close-icon"><i data-feather="x"></i></a>
-        <div class="modal-content">
-          <img src="img/products/1.jpg" alt="Product 1" />
-          <div class="product-content">
-            <h3>Product 1</h3>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quod facilis, quo animi accusantium sequi quaerat error, cupiditate similique dicta impedit laboriosam dolores sunt autem earum.</p>
-            <div class="product-stars">
-              <i data-feather="star" class="star-full"></i>
-              <i data-feather="star" class="star-full"></i>
-              <i data-feather="star" class="star-full"></i>
-              <i data-feather="star" class="star-full"></i>
-              <i data-feather="star"></i>
-            </div>
-            <div class="product-price">IDR 30K <span>IDR 55K</span></div>
-            <a href="#"><i data-feather="shopping-cart"></i> <span>add to cart</span></a>
-            >
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Modal Box Item Detail end -->
 
     <!-- App -->
     <script src="src/app.js"></script>
